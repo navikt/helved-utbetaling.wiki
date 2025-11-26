@@ -4,7 +4,7 @@ Fellestjeneste for å enklere kunne utbetale, avstemme og simulere utbetalinger 
 # Why monorepo
 Det er fler teknologier involvert i en middlware mellom nyere og eldre teknologier.
 
-Derfor har vi separert tjenestene (under `/apps`) mot vedtaksteamene og mot legacy systemene.
+Derfor har vi separert tjenestene (under `/apps`) mot hhv vedtaksteamene og legacy systemene.
 
 Egne biblioteker (under `/libs`) gjør oppgradering på tvers av tjenester sømløst og robust
 fordi vi kan bygge alle systemene samtidig.
@@ -22,4 +22,8 @@ JAXb (xml soap webservice)
 Open Telemetry (tracing)
 
 # Architecture
-TODO
+- abetal - async integrasjon mot vedtaksteamene
+- urskog - mq og ws integrasjon mot oppdagssystemet
+- utsjekk - synkron integrasjon mot vedtaksteamene
+
+TODO: diagram
