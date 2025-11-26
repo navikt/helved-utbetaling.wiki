@@ -17,7 +17,7 @@ For å bygge og teste hele repoet: `./gradlew build` eller `./gradlew test`.
 Bygg kjøres automatisk ved push til `main` branch. Her kjøres tester bygg, og ved suksess deployes dev og prod i parallell.
 
 Vi har en workflow per applikasjon, og en egen workflow for `pull-requests` som benyttes av dependabot.
-I tillegg har alle topics en egen workflow.
+I tillegg har alle `topics` en egen workflow.
 
 # Testing & Quality
 Vi følger HoneyComb testing strategy, dvs at vi har flest integration tester (som martin fowler kaller component testing), og vi har få eller ingen integrated tester (e2e) eller implementation detail tester (unit-tester). Dvs at vi ikke bryr oss om implementasjonsdetaljer men heller legger lista på testet funksjonalitet. Vi får et mer robust test-grunnlag og vi styrker regresjon ved endringer.
