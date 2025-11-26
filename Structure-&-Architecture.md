@@ -1,3 +1,4 @@
+# Repository structure
 ```
 .
 ├── apps/
@@ -34,3 +35,9 @@
 ├── Dockerfile.streams    # Dockerfile for kafka streams apper (deprecated)
 └── Dockerfile            # Dockerfile for postgres apper (deprecated)
 ```
+
+# Dependencies
+
+# Shared libraries
+
+# Data flow & Communication
